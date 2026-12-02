@@ -1,8 +1,3 @@
-# NeetCode Solutions — @ahmed-hegazyy
-
-> Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
-
----
 
 ## What is this?
 
