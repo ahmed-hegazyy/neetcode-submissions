@@ -75,9 +75,18 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0682-baseball-game) |
 ## Simulation
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0682-baseball-game) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
