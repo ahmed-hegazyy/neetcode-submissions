@@ -1,19 +1,18 @@
 class Solution:
     def countStudents(self, students: list[int], sandwiches: list[int]) -> int:
-        
-        count0=students.count(0)
-        count1=len(students)-count0
+        numOfStudents=len(students)
+        count=Counter(students)
 
         for sandwiche in sandwiches:
-            if sandwiche == 0:
-                if count0 == 0:
-                    return count1
-                count0 -=1
+            if count[sandwiche] > 0:
+                count[sandwiche]-=1
+                numOfStudents-=1
             else:
-                if count1 == 0:
-                    return count0
-                count1 -=1
+              return numOfStudents
+        
+        return numOfStudents
+        
 
-        return 0
+        
 
 
