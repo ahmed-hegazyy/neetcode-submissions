@@ -72,15 +72,18 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0682-baseball-game) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0682-baseball-game) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Simulation
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0682-baseball-game) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## String
 |  |
 | ------- |
@@ -89,4 +92,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0020-valid-parentheses) |
+## Queue
+|  |
+| ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
