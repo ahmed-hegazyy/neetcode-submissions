@@ -104,4 +104,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0155-min-stack](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0225-implement-stack-using-queues) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/ahmed-hegazyy/neetcode-submissions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
