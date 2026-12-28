@@ -10,3 +10,5 @@ class Solution:
            if count1[i] != count2[i]:
                 return False
         return True
+
+# Time Complixity: o(n)
